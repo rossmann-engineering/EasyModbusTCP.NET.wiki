@@ -7,7 +7,7 @@ Parameter port: Port of Modbus-TCP Server listening
 Constructor - Executed when object is created - for serial line connection (RTU)<br>
 Parameter serialPort: Serial-Port Name e.G. "COM1"
 
-<b>ModbusClient()</br><br>
+<b>ModbusClient()</b><br>
 Constructor - Executed when Object is created
 
 <b>void Connect()</b><br>
