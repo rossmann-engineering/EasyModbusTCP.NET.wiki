@@ -23,6 +23,8 @@ Name of Client-Class: ModbusClient
 Name of Namespace: EasyModbus
 
 Methods Client: [Methods ModbusClient]
+***
+
 Properties Client: [Properties ModbusClient]
 Methods Server: [Methods ModbusServer]
 Properties Server: [Properties ModbusServer]
