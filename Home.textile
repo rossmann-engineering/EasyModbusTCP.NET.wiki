@@ -26,4 +26,4 @@ Methods Client: <a href="https://github.com/rossmann-engineering/EasyModbusTCP.N
 Properties Client: <a href="https://github.com/rossmann-engineering/EasyModbusTCP.NET/wiki/Properties-ModbusClient">[Properties ModbusClient]</a><br>
 Methods Server: <a href="https://github.com/rossmann-engineering/EasyModbusTCP.NET/wiki/Methods-ModbusServer">[Methods ModbusServer]</a><br>
 Properties Server: <a href="https://github.com/rossmann-engineering/EasyModbusTCP.NET/wiki/Properties-ModbusServer">[Properties ModbusServer]</a><br>
-Events Server: [Events ModbusServer]
+Events Server: <a href="https://github.com/rossmann-engineering/EasyModbusTCP.NET/wiki/Events-ModbusServer">[Events ModbusServer]</a><br>
