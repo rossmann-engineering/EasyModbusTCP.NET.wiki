@@ -1,5 +1,4 @@
 Welcome to the EasyModbusTCP Library!
-
 This is a Modbus-TCP (UDP) library (.dll) for .NET and (.JAR) for JAVA implementations.
 
 The Client-library also supports Modbus RTU over serial line (.NET only).
