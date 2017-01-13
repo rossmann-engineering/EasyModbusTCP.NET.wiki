@@ -22,9 +22,8 @@ Name of Server-Class: ModbusServer
 Name of Client-Class: ModbusClient
 Name of Namespace: EasyModbus
 
-Methods Client: <a href="https://github.com/rossmann-engineering/EasyModbusTCP.NET/wiki/Methods-ModbusClient">[Methods ModbusClient]</a>
-
-Properties Client: [Properties ModbusClient]
+Methods Client: <a href="https://github.com/rossmann-engineering/EasyModbusTCP.NET/wiki/Methods-ModbusClient">[Methods ModbusClient]</a><br>
+Properties Client: <a href="https://github.com/rossmann-engineering/EasyModbusTCP.NET/wiki/Properties-ModbusClient">[Properties ModbusClient]</a><br>
 Methods Server: [Methods ModbusServer]
 Properties Server: [Properties ModbusServer]
 Events Server: [Events ModbusServer]
